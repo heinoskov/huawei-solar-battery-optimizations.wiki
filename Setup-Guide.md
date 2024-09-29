@@ -21,6 +21,16 @@ Find your Huawei Solar inverter and battery device IDs in the Home Assistant dev
 - `input_text.hsbo_device_id_inverter`: Your Huawei inverter device ID
 - `input_text.hsbo_device_id_batteries`: Your Huawei battery device ID
 
+To find the device IDs follow these steps:
+
+1.  Go to Developer Tools - Actions
+2.  In the action box, write Huawei Solar: Forcible Charge (to find Batteries ID) 
+3.  Find your device in the dropdown select "Batteries" for your battery (do not use Battery 1)
+4.  Select "GO TO YAML MODE" 
+5.  Note down ID for the device
+
+Repeat above steps to find your inverter. Use "Huawei Solar: Limit the power fed to the grid" to find Inverter ID the same way. 
+
 ### 2. Energi Data Service Sensors
 
 Locate the correct entities from the Energi Data Service integration:
