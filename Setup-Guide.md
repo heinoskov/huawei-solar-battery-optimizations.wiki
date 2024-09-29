@@ -10,6 +10,8 @@ Before starting, make sure you have the following integrations installed and con
 2. [Solcast integration by oziee](https://github.com/BJReplay/ha-solcast-solar)
 3. [Energi Data Service integration by MTrab](https://github.com/MTrab/energidataservice)
 
+For Energi Data Service please create two sensors - one for the total price and one for the spotprice
+
 ## Configuration Steps
 
 ### 1. Huawei Solar Device IDs
